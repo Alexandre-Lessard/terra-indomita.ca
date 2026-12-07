@@ -25,3 +25,7 @@ photographs (`hero-background.jpg`, `about-forest.jpg` cropped from it,
 (built from the crest and the hero photograph) belong to Terra Indomita, all
 rights reserved. They are licensed to this site and Terra Indomita's own
 channels only, and are not covered by the repository's MIT or CC BY licences.
+
+The share image is built from `ops/og-image/og-image.html`: edit the page, then
+run `ops/og-image/render.sh`. When it changes, bump the `?v=` in `OG_IMAGE`
+(`frontend/src/app/layout.tsx`) so Facebook fetches it again.

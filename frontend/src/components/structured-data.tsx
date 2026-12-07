@@ -20,7 +20,8 @@ const organization = {
   },
   areaServed: [
     { "@type": "AdministrativeArea", name: "Montérégie" },
-    { "@type": "AdministrativeArea", name: "Rive-Sud de Montréal" },
+    { "@type": "AdministrativeArea", name: "Estrie" },
+    { "@type": "AdministrativeArea", name: "Montréal" },
   ],
   sameAs: SOCIAL_LINKS,
 };

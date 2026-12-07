@@ -19,7 +19,7 @@ export const FAQ_ITEMS: FaqItem[] = [
   {
     question: "Où se déroulent les activités ?",
     answer:
-      "Principalement en Montérégie, sur des terrains privés. La municipalité est indiquée pour chaque événement ; l'adresse exacte est transmise après l'inscription. D'autres terrains s'ajouteront ailleurs au Québec : le calendrier dit où et quand.",
+      "L'école est nomade : en Montérégie, en Estrie et à Montréal, sur des terrains privés. La municipalité est indiquée pour chaque événement ; l'adresse exacte est transmise après l'inscription. Le calendrier dit où et quand.",
   },
   {
     question: "À qui s'adressent les stages ?",

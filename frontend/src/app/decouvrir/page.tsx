@@ -10,7 +10,7 @@ import { SOCIAL_LINKS } from "@/lib/site";
 export const metadata: Metadata = {
   title: "Découvrir Terra Indomita — prochaines activités",
   description:
-    "Vous arrivez du dépliant ? Voici les prochaines activités de Terra Indomita, école de plein air en Montérégie, et comment vous inscrire.",
+    "Vous arrivez du dépliant ? Voici les prochaines activités de Terra Indomita, école de plein air nomade, et comment vous inscrire.",
   alternates: { canonical: "/decouvrir/" },
 };
 
@@ -40,7 +40,7 @@ export default function DiscoverPage() {
           priority
         />
         <p className="mt-6 text-sm font-semibold uppercase tracking-[0.2em] text-brand-accent">
-          École de plein air · Montérégie, et ailleurs
+          École de plein air nomade · Montérégie · Estrie · Montréal
         </p>
         <h1 className="mt-3 text-[clamp(2rem,5vw,3rem)] font-bold leading-tight">
           Se sentir chez soi en forêt.

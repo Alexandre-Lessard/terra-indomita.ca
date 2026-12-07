@@ -1,8 +1,9 @@
 # Terra Indomita
 
-Website of Terra Indomita, an outdoor school in Franklin, Québec: a one-page
-site with an events calendar, online registration and a small admin for the
-organizer. Everything runs on a single Cloudflare Worker.
+Website of Terra Indomita, a nomadic outdoor school in Québec (Montérégie,
+Estrie, Montréal): a one-page site with an events calendar, online registration
+and a small admin for the organizer. Everything runs on a single Cloudflare
+Worker.
 
 - Production: https://terra-indomita.ca
 - Staging: behind Cloudflare Access (see [workflow](docs/workflow.md))

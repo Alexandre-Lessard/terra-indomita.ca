@@ -9,7 +9,10 @@ const nunito = Nunito({
   weight: ["300", "400", "600", "700"],
 });
 
-const TITLE = "Terra Indomita — École de plein air en Montérégie";
+// The version query makes Facebook and others fetch the image again when it changes.
+const OG_IMAGE = "/images/og-terra-indomita.jpg?v=2";
+
+const TITLE = "Terra Indomita — École de plein air nomade";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -28,10 +31,10 @@ export const metadata: Metadata = {
     description: SITE_DESCRIPTION,
     images: [
       {
-        url: "/images/og-terra-indomita.jpg",
+        url: OG_IMAGE,
         width: 1200,
         height: 630,
-        alt: "Terra Indomita, école de plein air en Montérégie",
+        alt: "Terra Indomita, école de plein air nomade : Montérégie, Estrie, Montréal",
       },
     ],
   },
@@ -39,7 +42,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: TITLE,
     description: SITE_DESCRIPTION,
-    images: ["/images/og-terra-indomita.jpg"],
+    images: [OG_IMAGE],
   },
 };
 
