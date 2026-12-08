@@ -20,7 +20,7 @@ plan below:
   answer for the zone's 1800 s negative TTL: the site looked down for up to
   30 minutes on those machines while the new records were already live.
 
-Still to do: section 4, and section 5 from 2026-11-05.
+Still to do: section 4, and the last items of section 5.
 
 State prepared before cutover (2026-09-21):
 
@@ -93,12 +93,23 @@ its deployments. Events created in the new admin in the meantime are not in Dire
 
 ## 5. One week later: decommission
 
-- [ ] Stop Directus on LocalProdServer (`sudo systemctl disable --now directus`).
-      Its working copy is a clone of this repository whose `cms/data.db` is the
-      live database: never `git pull` in it (the history has been rewritten).
-- [ ] Remove `api.terra-indomita.ca` and `admin.terra-indomita.ca` from the tunnel,
-      then their DNS records.
-- [ ] Delete the Access application "Terra Indomita Admin" and the cache rules for `/items/*`.
-- [ ] Delete the Cloudflare Health Check on `api.terra-indomita.ca/server/health`.
+**Done on 2026-12-08, except where noted.** Directus runs in a container that
+also hosts other services and that will be deleted whole later, so nothing was
+removed from it. Instead, everything the site could need was checked to exist
+elsewhere, and everything outside the container that pointed to it was removed:
+
+- The three Directus events are in production D1 with the same ids;
+  `global_settings` was empty; the legacy site's assets are all in this
+  repository's history. The only file found nowhere else, an image attached to
+  no event, was copied to the untracked `notes/`.
+- The `postgres-prod` container never held any Terra Indomita database.
+
+- [x] DNS records `api.terra-indomita.ca` and `admin.terra-indomita.ca` deleted
+      (they pointed to the `cms-admin` tunnel).
+- [x] Access application "Terra Indomita Admin" deleted (`admin.terra-indomita.ca`,
+      `api.terra-indomita.ca/admin`, `/auth`). "Terra Indomita site admin" stays.
+- [x] Cache rules for `/items/*` and the Health Check: none existed any more.
+- [ ] The `cms-admin` tunnel (`0cddd6db…`) now publishes only the two deleted
+      hostnames: delete it in Networking › Tunnels once its container is gone.
 - [ ] Delete the Pages project `terra-indomita-ca`.
 - [ ] Remove the keyring entry `service terra-indomita key directus-admin`.
