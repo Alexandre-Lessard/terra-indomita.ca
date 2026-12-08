@@ -112,4 +112,4 @@ elsewhere, and everything outside the container that pointed to it was removed:
 - [ ] The `cms-admin` tunnel (`0cddd6db…`) now publishes only the two deleted
       hostnames: delete it in Networking › Tunnels once its container is gone.
 - [ ] Delete the Pages project `terra-indomita-ca`.
-- [ ] Remove the keyring entry `service terra-indomita key directus-admin`.
+- [x] Keyring entry `service terra-indomita key directus-admin` removed.
